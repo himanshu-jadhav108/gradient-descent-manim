@@ -18,7 +18,7 @@ A cinematic, first-principles mathematical orchestration explaining optimization
 This repository hosts a production-grade visualization project designed using **Manim (Community Edition)** to build a geometric, first-principles understanding of Gradient Descent. The animations avoid static slides and instead rely on fluid, dynamic coordinate systems to build a robust mental model of machine learning optimization.
 
 <div align="center">
-  <video src="media/videos/gradient_descent_visualization/2160p60/CompleteVideo.mp4" controls autoplay loop width="100%" style="border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.45); border: 1px solid #1A3A5C; background: #0B0F19;">
+  <video src="Manim-Gradient-Descent.mp4" controls autoplay loop width="100%" style="border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.45); border: 1px solid #1A3A5C; background: #0B0F19;">
     Your browser does not support the video tag.
   </video>
   <p align="center">
@@ -84,7 +84,7 @@ An elegant presentation breaking down the mathematical terms of the gradient des
 ### Chapter 3: Dynamic Tangent Calibration
 A real-time geometric representation of derivatives, recalculating slope tangent lines as parameters slide.
 <div align="center">
-  <img src="logo.jpg" alt="Dynamic Gradient Slope Preview" width="80%" style="border-radius: 8px; border: 1px solid #2A3142;" />
+  <img src="chapter3_preview.png" alt="Dynamic Gradient Slope Preview" width="80%" style="border-radius: 8px; border: 1px solid #2A3142;" />
 </div>
 
 ### Chapter 5: Hyperparameter Performance Panels
@@ -204,7 +204,7 @@ gradient-descent-manim/
 │               └── CompleteVideo.mp4    # Final high-fidelity orchestrator output file
 ├── .gitignore                           # Excludes python build caches, raw logs, and env configs
 ├── README.md                            # Comprehensive developer, engineer, and recruiter documentation
-├── logo.jpg                             # Branding watermark overlay applied to scene layers
+├── chapter3_preview.png                 # Preview asset representing chapter 3 tangent calibration
 ├── script.txt                           # Expressive voiceover narration script optimized for TTS systems
 ├── clue.txt                             # Frame-by-frame visual markers and audio-sync timeline cues
 └── gradient_descent_visualization.py    # Consolidated rendering codebase holding all mathematical scenes
@@ -358,7 +358,7 @@ This project is licensed under the terms of the **MIT License**. For full licens
 
 ---
 
-## 👨‍💻 Maintainer
+## 👨‍💻 Creator
 
 <div align="center">
 
@@ -369,8 +369,11 @@ This project is licensed under the terms of the **MIT License**. For full licens
 Developing elegant mathematical animations, machine learning visualizations, and data science architecture models.
 
 [![GitHub](https://img.shields.io/badge/GitHub-himanshu--jadhav108-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshu-jadhav108)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Himanshu_Jadhav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himanshu-jadhav-328082339)
+
 [![Instagram](https://img.shields.io/badge/Instagram-himanshu__jadhav__108-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/himanshu_jadhav_108?igsh=MWYxamppcTBlY3Rl)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-4F5D95?style=for-the-badge&logo=vercel&logoColor=white)](https://himanshu-jadhav-portfolio.vercel.app/)
 
 </div>
