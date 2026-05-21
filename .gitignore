@@ -1,0 +1,10 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Manim virtual environment
+manim-env/
+
+# Manim output media files
+media/
