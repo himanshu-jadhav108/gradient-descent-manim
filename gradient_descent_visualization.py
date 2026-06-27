@@ -1201,14 +1201,15 @@ class CompleteVideo(ThreeDScene):
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
-print("""
-RENDER COMMANDS:
-manim -pql gradient_descent_visualization.py CompleteVideo
-manim -pql gradient_descent_visualization.py IntroScene
-manim -pql gradient_descent_visualization.py LossFunctionScene
-manim -pql gradient_descent_visualization.py GradientVisualizationScene
-manim -pql gradient_descent_visualization.py GradientDescent2DScene
-manim -pql gradient_descent_visualization.py LearningRateComparisonScene
-manim -pqh gradient_descent_visualization.py ThreeDGradientDescentScene
-manim -pql gradient_descent_visualization.py OutroScene
-""")
+
+# RENDER COMMANDS:
+# manim -pql gradient_descent_visualization.py CompleteVideo
+# manim -pql gradient_descent_visualization.py IntroScene
+# manim -pql gradient_descent_visualization.py LossFunctionScene
+# manim -pql gradient_descent_visualization.py GradientVisualizationScene
+# manim -pql gradient_descent_visualization.py GradientDescent2DScene
+# manim -pql gradient_descent_visualization.py LearningRateComparisonScene
+# manim -pqh gradient_descent_visualization.py ThreeDGradientDescentScene
+# manim -pql gradient_descent_visualization.py OutroScene
+
+
